@@ -1,0 +1,16 @@
+# Binaries
+/bin/
+*.exe
+
+# Go build cache
+*.test
+*.out
+
+# Environment files
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
